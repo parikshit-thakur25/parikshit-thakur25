@@ -16,14 +16,26 @@ for i, d in enumerate(days):
     y = 26 + row * 15
     lvl = min(max(int(d.get("level", 0)), 0), 4)
     fill = colors[lvl]
-    rects.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2.5" fill="{fill}"/>')
+    if lvl == 0:
+        # Non-contributed block: eaten smoothly as the fish swims past column x
+        t_hit = max(0.02, min(0.92, (x + 40) / 910.0))
+        t_gone = min(0.95, t_hit + 0.025)
+        rects.append(
+            f'<rect x="{x}" y="{y}" width="11" height="11" rx="2.5" fill="{fill}">'
+            f'<animate attributeName="opacity" values="1;1;0;0;1" '
+            f'keyTimes="0;{t_hit:.3f};{t_gone:.3f};0.98;1" dur="16s" repeatCount="indefinite"/>'
+            f'</rect>'
+        )
+    else:
+        # Contributed green day: always stays 100% static and visible
+        rects.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="2.5" fill="{fill}"/>')
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 156" width="100%">
   <rect width="832" height="156" rx="10" fill="#0d1117"/>
   <g>
     {"".join(rects)}
   </g>
-  <!-- Animated Cyber Cyan Fish (all green contribution cells stay static & visible) -->
+  <!-- Animated Cyber Cyan Fish eating non-contributed blocks -->
   <g>
     <animateTransform attributeName="transform" type="translate"
       values="-40,74; 180,52; 410,96; 650,58; 870,76"
@@ -47,4 +59,4 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 156" width="1
 
 with open("contribution-fish.svg", "w", encoding="utf-8") as f:
     f.write(svg)
-print(f"Generated contribution-fish.svg with {len(days)} days")
+print("Updated contribution-fish.svg with eaten non-contributed blocks")
