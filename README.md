@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 🎓 **Education**: B.Tech CSE (AI & Data Science) @ **Graphic Era University** (2025–2029)
 - ⚙️ **Systems & DevTools**: Built **MiniGit v1.0** (pure-Python Git engine from scratch) & **CodeLens Studio** (live AST flowcharts + Big-O complexity analyzer)
@@ -20,7 +20,7 @@
 
 ---
 
-## 🏙️ 3D Contribution Skyline
+## 3D Contribution Skyline
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/parikshit-thakur25/parikshit-thakur25/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Skyline" width="100%" />
@@ -28,7 +28,7 @@
 
 ---
 
-## 🐠 Contribution Fish
+## Contribution Activity
 
 <p align="center">
   <img src="contribution-fish.svg" alt="GitHub Contribution Fish" width="100%" />
@@ -36,7 +36,7 @@
 
 ---
 
-## 🔥 Featured Projects
+## Featured Projects
 
 | Project | Tech Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
@@ -48,7 +48,7 @@
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
