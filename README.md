@@ -28,10 +28,10 @@
 
 ---
 
-## 🐍 Contribution Snake
+## 🐠 Contribution Fish
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/parikshit-thakur25/parikshit-thakur25/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img src="contribution-fish.svg" alt="GitHub Contribution Fish" width="100%" />
 </p>
 
 ---
