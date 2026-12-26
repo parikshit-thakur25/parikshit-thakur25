@@ -1,7 +1,7 @@
 name: Generate Contribution Fish
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,5 +19,5 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add contribution-fish.svg
-          git commit -m "chore: update contribution fish graph" || exit 0
+          git commit -m "chore: live sync contribution fish graph" || exit 0
           git push
