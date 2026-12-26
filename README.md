@@ -44,6 +44,7 @@
 | **🔍 CodeLens Studio** | `Python` `FastAPI` `React 19` `Tree-Sitter` | Multi-language IDE (Python, C, C++, Java) with live AST flowcharts, step-by-step trace & Time/Space complexity analysis. | [Live Demo](https://codelens.parikshit07.tech) • [GitHub](https://github.com/parikshit-thakur25/CodeLens) |
 | **🗺️ Raahi360** | `Python` `FastAPI` `React 18` `TypeScript` `Leaflet` | AI travel intelligence across 40+ Indian destinations & 16 states with live weather telemetry, fog risk & suitability scoring. | [Live Demo](https://raahi360.parikshit07.tech) • [GitHub](https://github.com/parikshit-thakur25/raahi360) |
 | **🫀 CardioVision AI** | `Python` `Scikit-Learn` `Flask` `Pandas` | 11-biomarker cardiac risk scoring powered by calibrated Extra Trees (88.6% test accuracy, 93.5% ROC-AUC) & Shapley attribution. | [Live Demo](https://heart-disease-prediction-f37g.onrender.com) • [GitHub](https://github.com/parikshit-thakur25/heart-disease-prediction) |
+| **💳 PocketLedger** | `React 18` `TypeScript` `Express` `Prisma` `PostgreSQL` | Full-stack student allowance & daily spending tracker with daily budget pace & cycle trends. | [Live Demo](https://pocketledger.parikshit07.tech/) • [GitHub](https://github.com/parikshit-thakur25/Pocket-Ledger) |
 | **⚡ Parikshit07.tech** | `HTML5` `CSS3` `Vanilla JS` `Canvas` | AMOLED dark portfolio with live SVG calligraphy intro, interactive CLI terminal, Command Palette (`Cmd+K`) & live GitHub heatmap. | [Live Site](https://www.parikshit07.tech) • [GitHub](https://github.com/parikshit-thakur25/parikshit-portfolio) |
 
 ---
