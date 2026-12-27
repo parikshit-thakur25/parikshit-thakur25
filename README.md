@@ -92,15 +92,13 @@ I work primarily with **Python, TypeScript/JavaScript, React, FastAPI, Express, 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parikshit-thakur25&show_icons=true&count_private=true&hide_border=true&title_color=06B6D4&text_color=E5E7EB&icon_color=06B6D4&bg_color=0D1117&rank_icon=github" height="180" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=parikshit-thakur25&theme=transparent&hide_border=true&dates=E5E7EB&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideNums=E5E7EB&currStreakNum=E5E7EB&sideLabels=E5E7EB" height="180" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parikshit-thakur25&layout=compact&hide_border=true&title_color=06B6D4&text_color=E5E7EB&bg_color=0D1117&langs_count=8" height="180" alt="Top Languages" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parikshit-thakur25&bg_color=0D1117&color=E5E7EB&line=06B6D4&point=E5E7EB&area=true&hide_border=true" height="180" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=parikshit-thakur25&bg_color=0D1117&color=E5E7EB&line=06B6D4&point=E5E7EB&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 <br/>
