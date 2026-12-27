@@ -115,7 +115,7 @@ I work primarily with **Python, TypeScript/JavaScript, React, FastAPI, Express, 
 
 ```yaml
 learning:
-  - Data Structures & Algorithms (Striver A2Z)
+  - Data Structures & Algorithms (Problem Solving)
   - Full-Stack Development (Frontend & Backend)
   - Java (Fundamentals & OOP)
 
